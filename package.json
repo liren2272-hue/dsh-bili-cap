@@ -1,0 +1,22 @@
+{
+  "name": "@local/dsh-bili-cap",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Raise billion-context silent-direct body cap by setting BILI_SILENT_DIRECT_MAX_MB=24 in the shared host process (request-time env read).",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

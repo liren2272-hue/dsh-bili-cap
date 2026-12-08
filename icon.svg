@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="bili cap">
+  <title>dsh-bili-cap icon</title>
+  <defs>
+    <linearGradient id="dsh-bili-cap-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4f6bff"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="8" fill="url(#dsh-bili-cap-grad)"/>
+  <path d="M12.6 6.4 16.2 10H19.8L23.4 6.4" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="6" y="10" width="24" height="20" rx="5" fill="none" stroke="#ffffff" stroke-width="2.2"/>
+  <path d="M10 17.4h16M10 23h16" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.92"/>
+</svg>
